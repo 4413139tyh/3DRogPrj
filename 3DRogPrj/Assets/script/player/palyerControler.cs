@@ -55,7 +55,8 @@ public class palyerControler : MonoBehaviour
         //角色水平旋转
         transform.rotation = Quaternion.Euler(0, _yaw, 0);
         //支点上下俯仰
-        cameraPivot.localRotation = Quaternion.Euler(_pitch, 0, 0);
+        cameraPivot.localRotation = Quaternion.Euler(_pitch, _yaw, 0);
+
     }
     #endregion
     #region 移动逻辑
@@ -74,16 +75,9 @@ public class palyerControler : MonoBehaviour
 
         Vector3 moveDir = (camForward * v + camRight * h).normalized;
         float speed =  moveSpeed;
-
-        if (moveDir.magnitude > 0.1f)
-        {
-            //【关键区分】
-            //不开瞄准：角色朝着移动方向转
-            //开瞄准：角色始终朝向相机前方（射击需要）
-           
-
-            _cc.Move(moveDir * speed * Time.deltaTime);
-        }
+        this.transform.position+= moveDir*speed*Time.deltaTime;
+        cameraPivot.position = cameraPivot.position = transform.position
+                             + transform.right * 0.5f+ transform.up * 2f- transform.forward * 2f; ;
     }
     #endregion
     #region 重力
