@@ -11,6 +11,6 @@ public class roleManager
 
     public void loadRoles()
     {
-        rs = (roleSetting[])XmlDataMgr.Instance.load(typeof(roleSetting[]), "roleTable");
+        rs = XmlDataMgr.Instance.load<roleSetting[]>("roleTable");
     }
 }

@@ -11,7 +11,7 @@ public class configManager
     public configSetting cs = new configSetting();
     public void loadconfig()
     {
-        cs = (configSetting)XmlDataMgr.instance.load(typeof(configSetting), "ConfigSettings");
+        cs = XmlDataMgr.instance.load<configSetting>("ConfigSettings");
     }
     public void saveconfig()
     {

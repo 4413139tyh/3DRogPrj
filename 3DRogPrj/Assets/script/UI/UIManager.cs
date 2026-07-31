@@ -9,7 +9,7 @@ public class UIManager
     private Transform canvaTrans;
     private UIManager()
     {
-        GameObject canvas = GameObject.Instantiate(Resources.Load<GameObject>("UI/canvas"));
+        GameObject canvas = GameObject.Instantiate(Resources.Load<GameObject>("UI/Canvas"));
         canvaTrans = canvas.transform;
         //过场景不删，保证唯一
         GameObject.DontDestroyOnLoad(canvas);

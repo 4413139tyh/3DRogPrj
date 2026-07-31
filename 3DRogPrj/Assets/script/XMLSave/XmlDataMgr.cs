@@ -22,7 +22,7 @@ public class XmlDataMgr
             s.Serialize(sw,data);
         }
     }
-    public object load(Type type, string fileName)
+    public T load<T>( string fileName)
     {
         string path = Application.persistentDataPath + "/" + fileName + ".xml";
         //先查找可读可写文件夹
@@ -33,12 +33,12 @@ public class XmlDataMgr
             if (!File.Exists(path))
             {
                 //当两个文件夹都不存在 直接new个默认值的新对象
-                return Activator.CreateInstance(type);
+                return (T)Activator.CreateInstance(typeof(T));
             }
         }
         using (StreamReader sr = new StreamReader(path)) {
-                XmlSerializer s = new XmlSerializer(type);
-               return  s.Deserialize(sr); 
+                XmlSerializer s = new XmlSerializer(typeof(T));
+               return  (T)s.Deserialize(sr); 
         }
         
        
