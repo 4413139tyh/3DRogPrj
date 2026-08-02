@@ -6,13 +6,14 @@ public class GameDataManager
 {
     private static GameDataManager instance = new GameDataManager();
     public static GameDataManager Instance => instance;
-    public MusicData musicData;
+    
+    public configSetting configsetting;
     private GameDataManager()
     {
-        musicData = XmlDataMgr.instance.load<MusicData>("MUsicData");
+        configsetting = XmlDataMgr.instance.load<configSetting>("configSetting");
     }
-    public void SaveMusicData()
+    public void SaveSettingData()
     {
-        XmlDataMgr.instance.save(musicData, "MUsicData");
+        XmlDataMgr.instance.save(configsetting, "configSetting");
     }
 }

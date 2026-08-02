@@ -5,15 +5,17 @@ using UnityEngine;
 
 public class palyerControler : MonoBehaviour
 {
+    private static palyerControler instance = new palyerControler();
+    public static palyerControler Instance => instance;
     [Header("相机设置")]
     public Transform cameraPivot;
     public Camera mainCam;
-    public float lookSensitivity = 2f;
+    public float mouseSensitivity =GameDataManager.Instance.configsetting.mouseSensitivity; 
     public float pitchMin = -30f;
     public float pitchMax = 60f;
     [Header("移动参数")]
     public float moveSpeed = 5f; //playerManager.instance.playersetting.speed;
-    public float aimMoveSpeed = configManager.instance.cs.mouseSensitivity;
+    public float aimMoveSpeed = GameDataManager.Instance.configsetting.mouseSensitivity;
     public float rotateSmooth = 10f;
     public float gravity = -9.81f;
 
@@ -44,8 +46,8 @@ public class palyerControler : MonoBehaviour
     #region 视角旋转
     void LookControl()
     {
-        float mouseX = Input.GetAxis("Mouse X") * lookSensitivity;
-        float mouseY = Input.GetAxis("Mouse Y") * lookSensitivity;
+        float mouseX = Input.GetAxis("Mouse X") * mouseSensitivity;
+        float mouseY = Input.GetAxis("Mouse Y") * mouseSensitivity;
 
         _yaw += mouseX;
         _pitch -= mouseY;
@@ -80,17 +82,7 @@ public class palyerControler : MonoBehaviour
                              + transform.right * 0.5f+ transform.up * 2f- transform.forward * 2f; ;
     }
     #endregion
-    #region 重力
-    void ApplyGravity()
-    {
-        if (_cc.isGrounded && _velocity.y < 0)
-        {
-            _velocity.y = -2f;
-        }
-        _velocity.y += gravity * Time.deltaTime;
-        _cc.Move(_velocity * Time.deltaTime);
-    }
-    #endregion
+
     //ESC释放鼠标
     void LateUpdate()
     {

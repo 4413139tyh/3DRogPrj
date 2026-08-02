@@ -663,11 +663,11 @@ RectTransform:
   - {fileID: 6265266103627649561}
   - {fileID: 6061484166953970623}
   - {fileID: 3453953057081797147}
-  m_Father: {fileID: 6340364994593448048}
+  m_Father: {fileID: 2216847053718326132}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 280.5, y: 0.3}
+  m_AnchoredPosition: {x: 100.5, y: -38.300007}
   m_SizeDelta: {x: 500, y: 20}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &7825781064101491085
@@ -864,11 +864,11 @@ RectTransform:
   - {fileID: 6274878831357952685}
   - {fileID: 862042229052511579}
   - {fileID: 2699666891324876975}
-  m_Father: {fileID: 8281751611256950529}
+  m_Father: {fileID: 2216847053718326132}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 280.5, y: 0.3}
+  m_AnchoredPosition: {x: 101.099976, y: 36.3}
   m_SizeDelta: {x: 500, y: 20}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &5826162151640240322
@@ -958,14 +958,16 @@ RectTransform:
   - {fileID: 8565455496316679173}
   - {fileID: 394657998231168182}
   - {fileID: 8281751611256950529}
+  - {fileID: 7492635741497813972}
   - {fileID: 6340364994593448048}
+  - {fileID: 3431237309619228470}
   - {fileID: 323538120322201198}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.101, y: 0.16721544}
-  m_AnchorMax: {x: 0.88710743, y: 0.7542926}
-  m_AnchoredPosition: {x: 7.5, y: 24.5}
-  m_SizeDelta: {x: 275, y: 257}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 1, y: -3.5}
+  m_SizeDelta: {x: 48, y: -39}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &2008114071350796477
 CanvasRenderer:
@@ -988,7 +990,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 0, g: 0, b: 0, a: 0.49019608}
+  m_Color: {r: 0, g: 0, b: 0, a: 0.78431374}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -1024,6 +1026,7 @@ MonoBehaviour:
   voiceNum: {fileID: 7825781064101491085}
   mouseSpeed: {fileID: 3858636886456033263}
   mouseSpeedNum: {fileID: 5674218731108905071}
+  close: {fileID: 6264195132917134161}
 --- !u!1 &2424070122290454172
 GameObject:
   m_ObjectHideFlags: 0
@@ -1394,7 +1397,6 @@ RectTransform:
   m_Children:
   - {fileID: 1943292451839562211}
   - {fileID: 1290717703570907939}
-  - {fileID: 7492635741497813972}
   m_Father: {fileID: 2216847053718326132}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
@@ -2292,7 +2294,6 @@ RectTransform:
   m_Children:
   - {fileID: 7259677544447555083}
   - {fileID: 4096276734078628491}
-  - {fileID: 3431237309619228470}
   m_Father: {fileID: 2216847053718326132}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}

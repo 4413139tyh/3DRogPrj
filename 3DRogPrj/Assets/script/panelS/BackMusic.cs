@@ -12,7 +12,7 @@ public class BackMusic : MonoBehaviour
     {
         instance = this;
         BackSource=this.GetComponent<AudioSource>();
-        MusicData data = GameDataManager.Instance.musicData;
+        configSetting data = GameDataManager.Instance.configsetting;
         musicIsOpen(data.musicOpen);
         changeValue(data.musicNum);
     }

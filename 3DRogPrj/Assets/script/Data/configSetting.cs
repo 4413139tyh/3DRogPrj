@@ -6,9 +6,9 @@ using UnityEngine;
 
 public class configSetting 
 {
-   
-    [XmlAttribute]
     public float mouseSensitivity = 1.0f;
-    [XmlAttribute]
-    public float voiceprc = 1.0f;
+    public bool musicOpen = true;
+    public bool voiceOpen = true;
+    public float musicNum = 0.2f;
+    public float voiceNum = 0.2f;
 }
