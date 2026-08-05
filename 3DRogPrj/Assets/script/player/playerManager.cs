@@ -11,6 +11,6 @@ public class playerManager
     
     public void loadRoleSetting(int id)
     {
-        playersetting = roleManager.instance.rs[id];
+      
     }
 }

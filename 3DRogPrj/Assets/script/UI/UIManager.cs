@@ -42,22 +42,24 @@ public class UIManager
     /// </summary>
     /// <typeparam name="T"></typeparam>
     /// <param name="isFade">决定是否淡出完毕后删除</param>
-    public void hidePanel<T>(bool isFade=true) where T : basePanel
+    public void hidePanel<T>(bool isFade = true) where T : basePanel
     {
         string panelName = typeof(T).Name;
+        Debug.Log($"hidePanel: {panelName}, isFade: {isFade}");
         if (paneDic.ContainsKey(panelName))
         {
             if (isFade)
             {
                 paneDic[panelName].hideUI(() =>
                 {
-
+                    Debug.Log($"hideUI callback: {panelName}");
                 });
             }
             GameObject.Destroy(paneDic[panelName].gameObject);
             paneDic.Remove(panelName);
         }
     }
+
     public T GetPanel<T>() where T : basePanel
     {
         string panelName = typeof(T).Name;

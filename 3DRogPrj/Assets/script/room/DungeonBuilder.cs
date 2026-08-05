@@ -26,7 +26,7 @@ public class DungeonBuilder
     // DFS图存储
     private List<RoomBuild> roomGraph = new List<RoomBuild>();
     private HashSet<Vector2Int> occupiedGrids = new HashSet<Vector2Int>();
-    // 【改动】BFS队列 → DFS栈
+    //  DFS栈
     private Stack<RoomBuild> dfsStack = new Stack<RoomBuild>();
 
     private DungeonBuilder()
@@ -44,13 +44,13 @@ public class DungeonBuilder
 
         // 生成起点房间
         RoomBuild startNode = SpawnRoomLogicNode(Vector2Int.zero, spawnOrigin);
-     
+
         roomGraph.Add(startNode);
         occupiedGrids.Add(Vector2Int.zero);
         dfsStack.Push(startNode);
-         createCount = 1;
+        createCount = 1;
 
-        // 第一阶段：正常DFS随机拓展
+
         while (dfsStack.Count > 0 && createCount < maxRoomNum)
         {
             if (createCount == 1)

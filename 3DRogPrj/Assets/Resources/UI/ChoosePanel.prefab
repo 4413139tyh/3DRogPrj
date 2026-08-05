@@ -357,7 +357,7 @@ GameObject:
   - component: {fileID: 3953575237045468098}
   - component: {fileID: 3153807250500501066}
   m_Layer: 5
-  m_Name: right
+  m_Name: left
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2624,7 +2624,7 @@ GameObject:
   - component: {fileID: 2729395106910213007}
   - component: {fileID: 7791634365363292949}
   m_Layer: 5
-  m_Name: left
+  m_Name: right
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3211,7 +3211,7 @@ GameObject:
   - component: {fileID: 7083032496427988005}
   - component: {fileID: 8026159272471885721}
   - component: {fileID: 5149465500539245825}
-  - component: {fileID: 1394302401354298518}
+  - component: {fileID: 4627911359109833416}
   m_Layer: 5
   m_Name: ChoosePanel
   m_TagString: Untagged
@@ -3286,7 +3286,7 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
---- !u!114 &1394302401354298518
+--- !u!114 &4627911359109833416
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -3299,4 +3299,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   isShow: 0
+  roleNum: 0
+  roleID: 0
+  rolePoint: {fileID: 0}
   back: {fileID: 8699349035756752848}
+  left: {fileID: 3153807250500501066}
+  right: {fileID: 7791634365363292949}
+  start: {fileID: 8436450954783812149}
+  name: {fileID: 7216923609425831292}
+  atk: {fileID: 4552757585852600890}
+  def: {fileID: 6701140717619306009}
+  hp: {fileID: 3320170959001212148}

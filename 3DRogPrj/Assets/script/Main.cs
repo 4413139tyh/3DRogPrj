@@ -7,10 +7,12 @@ public class Main : MonoBehaviour
     // Start is called before the first frame update
     void Start()
     {
-       // UIManager.Instance.showPanel<BeginPanel>();
-        DungeonBuilder.Instance.BuildCurrentFloor();
-        DungeonBuilder.Instance.RoomSet();
-        DungeonBuilder.Instance.InstantiateAllRoomObject();
+        GameDataManager.Instance.init();
+        UIManager.Instance.showPanel<BeginPanel>();
+        BackMusic.Instance.Init();
+       // DungeonBuilder.Instance.BuildCurrentFloor();
+        //DungeonBuilder.Instance.RoomSet();
+        //DungeonBuilder.Instance.InstantiateAllRoomObject();
     }
 
     // Update is called once per frame

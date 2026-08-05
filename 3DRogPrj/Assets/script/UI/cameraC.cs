@@ -14,13 +14,14 @@ public class cameraC : MonoBehaviour
         instance = this;
         director = this.GetComponent<PlayableDirector>();
     }
+   
     void Update()
     {
-        // Ö´ÐÐµ¹²¥Âß¼­
+         // Ö´ÐÐµ¹²¥Âß¼­
         if (isRewinding)
         {
            
-            director.time -= Time.fixedDeltaTime;
+            director.time -= Time.deltaTime*2;
             director.Evaluate(); // Ç¿ÖÆË¢ÐÂ»­Ãæ
 
             if (director.time <= 0)
