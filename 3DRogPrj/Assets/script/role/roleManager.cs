@@ -22,9 +22,10 @@ public class roleManager
             Debug.LogError("角色生成失败，SpawnRole返回null");
             return;
         }
-        while(GetCamera.Instance!=null)
-        GetCamera.Instance.following();
-      
+       
+            palyerControler.Instance.freeLookCam.Follow = roleManager.instance.role.transform;
+        Debug.Log($"[角色初始化] timeScale={Time.timeScale}");
+
     }
 }
     

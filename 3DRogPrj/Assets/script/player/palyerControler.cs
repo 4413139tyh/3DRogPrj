@@ -1,3 +1,4 @@
+using Cinemachine;
 using System.Collections;
 using System.Collections.Generic;
 using System.Security.Claims;
@@ -8,8 +9,9 @@ public class palyerControler : MonoBehaviour
     public static palyerControler Instance { get; private set; }
    
     public RoleInputSystem InS;
-  
+    public CinemachineFreeLook freeLookCam;
     public Vector2 moves;
+    public Vector3 moveD;
     public int id;
     public bool isFire;
     public bool isRush;
@@ -24,6 +26,7 @@ public class palyerControler : MonoBehaviour
     public float aimMoveSpeed = GameDataManager.Instance.configsetting.mouseSensitivity;
     void Awake()
     {
+
         // 标准MonoBehaviour单例，由Unity挂载组件自动赋值
         if (Instance == null)
         {
@@ -54,13 +57,14 @@ public class palyerControler : MonoBehaviour
     {
         InS.Disable();
     }
-    void FixedUpdate()
+    void Update()
     {
         getInput();
     }
     public void getInput()
     {
         moves=InS.Player.Move.ReadValue<Vector2>().normalized;
+        moveD=new Vector3(moves.x,0,moves.y);
     }
     #region 移动逻辑
    

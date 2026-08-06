@@ -7,21 +7,28 @@ public class RoleBase : MonoBehaviour
     public Rigidbody rb;
     public float curHP;
     public float damage;
-    
+    void Awake()
+    {
+        rb = GetComponent<Rigidbody>();
+    }
     public  void init()
     {
-       rb= GetComponent<Rigidbody>();
         curHP = setting.HP;
         damage = setting.atk * setting.atkMultiplier;
     }
-    private void FixedUpdate()
+    private void Update()
     {
-    if(palyerControler.Instance.moves.sqrMagnitude > 0)
-    MoveControl();
+        if(palyerControler.Instance.moves.sqrMagnitude > 0)
+        MoveControl();
+        else
+        {
+           
+            rb.velocity = Vector3.zero;
+        }
     }
     void MoveControl()
     {
-        rb.velocity = palyerControler.Instance.moves * setting.speed;
+        rb.velocity = palyerControler.Instance.moveD * setting.speed*2;
     }
     public void Attack()
     {
